@@ -1,0 +1,29 @@
+# Installed sites see an update only after this has run.
+name: Announce release
+on:
+  release:
+    types: [published, edited, unpublished, deleted]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: announce
+jobs:
+  announce:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - name: Check the newest downloads and write update.json
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node announce.mjs
+      - name: Save the change
+        run: |
+          git add update.json
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Update the version feed'
+          git push
