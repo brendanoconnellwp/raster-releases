@@ -1,1 +1,11 @@
-{}
+{
+  "beta": {
+    "version": "0.3.0-rc.5",
+    "requires": "7.1",
+    "requires_php": "8.1",
+    "tested": "7.2",
+    "notes": [
+      "New versions of the theme and the plugin now appear on the normal WordPress Updates screen. Release candidates are offered to sites already running one. Everyone else is offered finished versions only."
+    ]
+  }
+}
