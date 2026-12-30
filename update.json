@@ -1,11 +1,19 @@
 {
   "beta": {
-    "version": "0.3.0-rc.5",
+    "version": "0.3.0-rc.6",
     "requires": "7.1",
     "requires_php": "8.1",
     "tested": "7.2",
     "notes": [
-      "New versions of the theme and the plugin now appear on the normal WordPress Updates screen. Release candidates are offered to sites already running one. Everyone else is offered finished versions only."
+      "Agents now build with Raster instead of around it. AGENTS.md ships with the theme and the plugin: every section, what it is for and what goes in it. A starting prompt to copy is under Appearance > Raster.",
+      "Put your own starter site in wp-content/raster-kits, with news posts, pages under other pages, submenus, and plain text and tables where no section fits.",
+      "wp raster kit check and the Starter sites screen list everything wrong with a starter before it is installed.",
+      "Update brings in changes to a starter you made. Pages edited in WordPress are kept, and nothing is deleted.",
+      "Preview every starter site before installing it: all its pages, at desktop, tablet and phone size. Nothing is added to your site.",
+      "Brand and the Site Editor now always agree. Brand opens with the styles your site has, wherever they were set, and writes only what you change.",
+      "Raster has one item in the Appearance menu. Starter sites and Brand are tabs inside it, beside a link to the WordPress Editor. Old addresses still work.",
+      "New section, All posts: a news list with ten posts to a page and page numbers.",
+      "Tables on phones no longer break words in half."
     ]
   }
 }
