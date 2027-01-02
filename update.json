@@ -1,15 +1,12 @@
 {
   "beta": {
-    "version": "0.3.0-rc.8",
+    "version": "0.3.0-rc.9",
     "requires": "7.1",
     "requires_php": "8.1",
     "tested": "7.2",
     "notes": [
-      "Connect an AI agent from Appearance > Raster > AI agent. It installs the official MCP Adapter and makes a limited account. Choose your app and you get the settings for that app only.",
-      "The screen tells you when your agent has signed in, and says what to try if it has not, and warns you if your server drops the sign-in details.",
-      "Ready for browser sign-in (OAuth), which apps such as claude.ai use. It appears when your MCP Adapter has it. The official version does not yet. You approve as the assistant, so the agent never gets your own permissions.",
-      "See each connection and when it was last used, and disconnect one without the others.",
-      "A prompt lets an agent set up the connection itself, with the password left out of the chat."
+      "A long word or an email address now wraps instead of making the page scroll sideways on a phone or when zoomed in.",
+      "Name each agent connection. It joins the list as soon as you create it, and the list shows when it signs in, without reloading."
     ]
   }
 }
